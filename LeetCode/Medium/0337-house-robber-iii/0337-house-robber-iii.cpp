@@ -10,21 +10,19 @@
  * };
  */
 class Solution {
-    pair<int, int> dfs(TreeNode* node) {
+    pair<int, int> helper(TreeNode* node) {
         if(node == nullptr)  return {0, 0};
 
-        pair<int, int> leftAmount = dfs(node->left);
-        pair<int, int> rightAmount = dfs(node->right);
+        auto left = helper(node->left);
+        auto right = helper(node->right);
 
-        int take = node->val + leftAmount.second + rightAmount.second;
-        int not_take = max(leftAmount.first, leftAmount.second) + max(rightAmount.first, rightAmount.second);
-        
-        return {take, not_take};
+        int rob = left.second + right.second + node->val;
+        int skip = max(left.first, left.second) + max(right.first, right.second);
+        return {rob, skip};
     }
 public:
     int rob(TreeNode* root) {
-        if(root == nullptr)  return 0;
-        pair<int, int> amounts = dfs(root);
-        return max(amounts.first, amounts.second);
+        auto result = helper(root);
+        return max(result.first, result.second);
     }
 };
