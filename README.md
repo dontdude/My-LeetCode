@@ -167,6 +167,7 @@ All my LeetCode Submission are available Here.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0005-longest-palindromic-substring/) | Medium |
+| [0010-regular-expression-matching](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0042-trapping-rain-water/) | Hard |
 | [0044-wildcard-matching](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0044-wildcard-matching/) | Hard |
@@ -332,6 +333,7 @@ All my LeetCode Submission are available Here.
 | [0003-longest-substring-without-repeating-characters](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0008-string-to-integer-atoi](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0008-string-to-integer-atoi/) | Medium |
+| [0010-regular-expression-matching](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0010-regular-expression-matching/) | Hard |
 | [0020-valid-parentheses](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Easy/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Easy/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
@@ -650,6 +652,7 @@ All my LeetCode Submission are available Here.
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0010-regular-expression-matching](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0010-regular-expression-matching/) | Hard |
 | [0021-merge-two-sorted-lists](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0044-wildcard-matching](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0044-wildcard-matching/) | Hard |
 | [0060-permutation-sequence](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0060-permutation-sequence/) | Hard |
