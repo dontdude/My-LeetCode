@@ -446,6 +446,7 @@ All my LeetCode Submission are available Here.
 | [0887-super-egg-drop](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0887-super-egg-drop/) | Hard |
 | [0981-time-based-key-value-store](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0981-time-based-key-value-store/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
 ## Binary Tree
@@ -590,6 +591,7 @@ All my LeetCode Submission are available Here.
 | [0371-sum-of-two-integers](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0371-sum-of-two-integers/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0887-super-egg-drop](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0887-super-egg-drop/) | Hard |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1359-count-all-valid-pickup-and-delivery-options/) | Hard |
 | [1406-stone-game-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1406-stone-game-iii/) | Hard |
@@ -728,6 +730,7 @@ All my LeetCode Submission are available Here.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0062-unique-paths/) | Medium |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1359-count-all-valid-pickup-and-delivery-options/) | Hard |
 | [1641-count-sorted-vowel-strings](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1641-count-sorted-vowel-strings/) | Medium |
 ## Merge Sort
@@ -788,6 +791,7 @@ All my LeetCode Submission are available Here.
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Easy/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
@@ -854,4 +858,20 @@ All my LeetCode Submission are available Here.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1406-stone-game-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1406-stone-game-iii/) | Hard |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
