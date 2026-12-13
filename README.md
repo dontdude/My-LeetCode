@@ -78,6 +78,7 @@ All my LeetCode Submission are available Here.
 | [1381-design-a-stack-with-increment-operation](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1406-stone-game-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1406-stone-game-iii/) | Hard |
 | [1476-subrectangle-queries](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1476-subrectangle-queries/) | Medium |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [1670-design-front-middle-back-queue](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1670-design-front-middle-back-queue/) | Medium |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1707-maximum-xor-with-an-element-from-array/) | Hard |
@@ -210,6 +211,7 @@ All my LeetCode Submission are available Here.
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1359-count-all-valid-pickup-and-delivery-options/) | Hard |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1406-stone-game-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1406-stone-game-iii/) | Hard |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [1641-count-sorted-vowel-strings](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1641-count-sorted-vowel-strings/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2304-minimum-path-cost-in-a-grid/) | Medium |
@@ -661,6 +663,7 @@ All my LeetCode Submission are available Here.
 | [0846-hand-of-straights](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/0846-hand-of-straights/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Easy/1331-rank-transform-of-an-array/) | Easy |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1547-minimum-cost-to-cut-a-stick/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
