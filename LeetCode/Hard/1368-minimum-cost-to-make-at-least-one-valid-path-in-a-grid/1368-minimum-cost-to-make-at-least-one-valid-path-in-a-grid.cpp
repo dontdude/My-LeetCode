@@ -19,6 +19,7 @@ public:
             int j = node.second.second;
             
             if(i == m - 1 && j == n - 1)  return cost;
+            if (cost > dist[i][j]) continue;
 
             for(int k = 0; k < 4; k++) {
                 int x = i + dx[k];
