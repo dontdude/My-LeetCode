@@ -87,6 +87,7 @@ All my LeetCode Submission are available Here.
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1707-maximum-xor-with-an-element-from-array/) | Hard |
 | [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1953-maximum-number-of-weeks-for-which-you-can-work/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Easy/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2050-parallel-courses-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/2050-parallel-courses-iii/) | Hard |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2304-minimum-path-cost-in-a-grid/) | Medium |
 | [2364-count-number-of-bad-pairs](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2364-count-number-of-bad-pairs/) | Medium |
 | [2365-task-scheduler-ii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2365-task-scheduler-ii/) | Medium |
@@ -221,6 +222,7 @@ All my LeetCode Submission are available Here.
 | [1641-count-sorted-vowel-strings](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1641-count-sorted-vowel-strings/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2050-parallel-courses-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/2050-parallel-courses-iii/) | Hard |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2304-minimum-path-cost-in-a-grid/) | Medium |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2327-number-of-people-aware-of-a-secret/) | Medium |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2770-maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
@@ -605,6 +607,7 @@ All my LeetCode Submission are available Here.
 | [1584-min-cost-to-connect-all-points](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1584-min-cost-to-connect-all-points/) | Medium |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2050-parallel-courses-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/2050-parallel-courses-iii/) | Hard |
 | [2467-most-profitable-path-in-a-tree](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2467-most-profitable-path-in-a-tree/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/2685-count-the-number-of-complete-components/) | Medium |
 ## Math
@@ -703,6 +706,7 @@ All my LeetCode Submission are available Here.
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2050-parallel-courses-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/2050-parallel-courses-iii/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -852,6 +856,7 @@ All my LeetCode Submission are available Here.
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/1857-largest-color-value-in-a-directed-graph/) | Hard |
+| [2050-parallel-courses-iii](https://github.com/dontdude/My-LeetCode/tree/main/LeetCode/Hard/2050-parallel-courses-iii/) | Hard |
 ## Bipartite Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
